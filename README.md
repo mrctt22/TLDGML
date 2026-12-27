@@ -11,6 +11,13 @@ This repository contains only the loader code and configuration. It does not
 contain the game executable, game project, assets, extracted files, screenshots
 or prebuilt mod packs.
 
+## Download
+
+Prebuilt loader packages are available on the
+[Releases](https://github.com/mrctt22/TLDGML/releases) page. The current release
+is **v0.1.0**; its zip contains `override.cfg`, `mods/mod_manager.gd` and this
+README.
+
 ## Repository contents
 
 | File | Purpose |
@@ -43,6 +50,9 @@ manifest.
 3. Create `<game>/mods/<id>/` folders for your mods. Each mod needs its
    `mod.json`, its PCK and its entry script.
 4. Start the game. Mods are loaded at startup.
+
+If you downloaded the release zip, extracting it into the game root supplies
+the files from steps 1 and 2; then continue with step 3.
 
 The `override.cfg` content used by this loader is:
 
