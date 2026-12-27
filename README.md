@@ -1,4 +1,4 @@
-# TLDGML
+# The Long Drive Godot Mod Loader
 
 **The Long Drive Godot Mod Loader** — a lightweight, code-only mod loader for
 the Godot build of *The Long Drive*.
